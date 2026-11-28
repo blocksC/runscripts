@@ -1,5 +1,6 @@
-for i, part in ipairs(game.workspace) do
-    part:destroy()
+local kaboom = false
+if kaboom then
+    for i, part in ipairs(game.workspace) do
+        part:destroy()
+    end
 end
-
--- kaboom everything is kaboom aaaa
