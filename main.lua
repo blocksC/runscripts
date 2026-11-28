@@ -1,7 +1,7 @@
 local workspaceItems = game.workspace:list()
 
 for index, name in ipairs(workspaceItems) do
-    print(index .. ": " .. name)
+    index:destroy()
 end
 print("")
 local coreItems = game.corescripts:list()
