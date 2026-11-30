@@ -1,6 +1,3 @@
-local kaboom = false
-if kaboom then
-    for i, part in ipairs(game.workspace) do
-        part:destroy()
-    end
-end
+local a = game.workspace.tiki 
+local b = game.workspace.hi
+a.Parent = b
