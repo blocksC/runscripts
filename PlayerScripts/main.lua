@@ -1,17 +1,14 @@
--- playerscripts/main.lua
--- main file to uh wel go into player scripts!
+local PlayerMain = {}
 
---[[
-controls/ its for controls like wasd for moving
-camera/ it does the camera stuff like rotation!
-]]
+function init()
+    -- imports and stuff
+    local camera = require("./camera/cameramain")
+    local controls = require("./controls/controlsmain")
 
-print("there isnt really anything here yet.")
+    -- init (for example nothing)
+    camera.init()
+    controls.init()
+    return nil
+end
 
--- imports and stuff
-local camera = require("./camera/cameramain")
-local controls = require("./controls/controlsmain")
-
--- init (for example nothing)
-camera.init()
-controls.init()
+return PlayerMain
